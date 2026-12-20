@@ -37,6 +37,30 @@ const Layout = ({ children }) => {
         {/* 4. AUTHOR */}
         <meta name="author" content="Sreedarsh T M" />
         <meta name="theme-color" content="#f13024" />
+
+        {/* 5. PROFILE IMAGE (shown by Google / social previews) */}
+        <meta property="og:type" content="profile" />
+        <meta property="og:title" content="Sreedarsh T M | RS and GIS Researcher" />
+        <meta property="og:url" content="https://sreedarsh.vercel.app" />
+        <meta property="og:image" content="https://sreedarsh.vercel.app/profile.jpg" />
+        <meta property="og:image:width" content="400" />
+        <meta property="og:image:height" content="400" />
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:image" content="https://sreedarsh.vercel.app/profile.jpg" />
+        <link rel="image_src" href="https://sreedarsh.vercel.app/profile.jpg" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Person",
+              name: "Sreedarsh T M",
+              url: "https://sreedarsh.vercel.app",
+              image: "https://sreedarsh.vercel.app/profile.jpg",
+              jobTitle: "Geoinformatics & Remote Sensing Researcher",
+            }),
+          }}
+        />
       </Head>
 
       <TopLeftImg />

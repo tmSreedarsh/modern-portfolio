@@ -37,18 +37,27 @@ const Header = () => {
           </Link>
 
           {/* SOCIALS & CV - COMPACT ROW LAYOUT */}
-          <div className="flex flex-row items-center gap-x-4 mt-2 lg:mt-0">
+          <div className="flex flex-row items-center gap-x-2 mt-2 lg:mt-0">
             {/* Social Icons */}
             <Socials />
             
-            {/* Download CV Button (Made Smaller/Compact for Mobile) */}
-            <a 
-              href="/Sreedarsh_TM_CV.pdf" 
-              download="Sreedarsh_TM_CV.pdf"
-              className="text-[10px] md:text-xs font-bold tracking-wider text-accent hover:text-white transition-all duration-300 border border-accent hover:bg-accent hover:text-primary px-3 py-1.5 rounded-full"
-            >
-              Download CV
-            </a>
+            <div className="flex items-center gap-x-1 sm:gap-x-2">
+              <a
+                href="/Sreedarsh_TM_CV.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="whitespace-nowrap text-[10px] md:text-xs font-bold tracking-wider text-accent hover:text-white transition-all duration-300 border border-accent hover:bg-accent hover:text-primary px-2 py-1.5 rounded-full"
+              >
+                Preview CV
+              </a>
+              <a
+                href="/Sreedarsh_TM_CV.pdf"
+                download="Sreedarsh_TM_CV.pdf"
+                className="whitespace-nowrap text-[10px] md:text-xs font-bold tracking-wider text-accent hover:text-white transition-all duration-300 border border-accent hover:bg-accent hover:text-primary px-2 py-1.5 rounded-full"
+              >
+                Download CV
+              </a>
+            </div>
           </div>
 
         </div>

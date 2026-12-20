@@ -79,7 +79,7 @@ const Socials = () => {
   };
 
   return (
-    <div className="flex items-center gap-x-3 md:gap-x-5 text-base md:text-lg -mt-4 xl:-mt-10">
+    <div className="flex items-center gap-x-1.5 sm:gap-x-3 md:gap-x-5 text-sm sm:text-base md:text-lg -mt-4 xl:-mt-10">
       {socialData.map((social, i) => (
         <a
           key={i}
