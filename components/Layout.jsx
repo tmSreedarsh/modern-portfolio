@@ -36,6 +36,7 @@ const Layout = ({ children }) => {
         
         {/* 4. AUTHOR */}
         <meta name="author" content="Sreedarsh T M" />
+        <meta name="robots" content="noindex" />
         <meta name="theme-color" content="#f13024" />
 
         {/* 5. PROFILE IMAGE (shown by Google / social previews) */}
